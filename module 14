@@ -1,0 +1,20 @@
+
+
+1. A generic is a feature in Java that lets you write classes, methods, and interfaces that operate on a type parameter rather than a specific data type.
+It improves type safety and reusability.
+
+2. In which situation/set-up is recursion best avoided?
+Recursion is best avoided when:
+The depth of recursion could be large or unbounded, risking a stack overflow.
+An iterative approach is simpler, clearer, or more efficient, such as:
+- looping through arrays/lists
+- dynamic programming problems
+- tail recursion is not optimized (Java does not do tail-call optimization)
+- Performance is critical, and allocating stack frames for each call is too costly.
+
+3. When would we prefer Throwable over try/catch?
+Use Throwable when:
+You’re writing a framework, testing tool, scheduler, or thread handler that must catch absolutely anything, including:
+- Exception
+- Errors
+- Custom exceptions
